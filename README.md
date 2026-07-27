@@ -18,10 +18,10 @@ I ported this game because it was my favourite arcade cabinet when I was a kid �
 - Vertical / TATE display (default CCW / 270°)
 - Interact menu for orientation, DIPs, and options
 - Pocket SDRAM for program, tile, and sprite ROMs
-- Compact M10K caches sized for Cyclone V 5CEBA4
+- Pass-through prog/tile caches (fits Cyclone V 5CEBA4; segment hit-cache remains)
 - Docker Quartus build path for Apple Silicon
 
-**Status:** v0.2 — playable Pocket port. Timing is not fully closed yet; see [docs/BRINGUP_RALLYBIKE.md](docs/BRINGUP_RALLYBIKE.md).
+**Status:** v0.2.1 — playable Pocket port. The 0.2.0 M10K cache experiment corrupted tiles; reverted. Timing not fully closed; see [docs/BRINGUP_RALLYBIKE.md](docs/BRINGUP_RALLYBIKE.md).
 
 ## Install
 

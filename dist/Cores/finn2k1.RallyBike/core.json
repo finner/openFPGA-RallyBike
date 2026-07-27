@@ -7,7 +7,7 @@
             "description": "Toaplan Rally Bike (TP-012) arcade core ported from MiSTer.",
             "author": "finn2k1",
             "url": "https://github.com/finn2k1/openFPGA-RallyBike",
-            "version": "0.2.0",
+            "version": "0.2.1",
             "date_release": "2026-07-27"
         },
         "framework": {
